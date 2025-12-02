@@ -1,0 +1,99 @@
+/* ==== ЗАГАЛЬНІ НАЛАШТУВАННЯ ==== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+    color: #222;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* ==== HEADER ==== */
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+header h1 { font-size: 2em; margin-bottom: 5px; }
+header p { font-size: 1em; margin-bottom: 10px; }
+header a { color: #fff; text-decoration: underline; }
+
+/* ==== ГОЛОВНИЙ КОНТЕНТ ==== */
+.main-content { 
+    display: grid; 
+    grid-template-columns: 1.5fr 1fr; 
+    gap: 20px; 
+    margin-top: 20px;
+}
+
+/* ==== ПАНЕЛЬ КЕРУВАННЯ ==== */
+.control-panel {
+    background: #eee;
+    padding: 15px;
+    border-radius: 8px;
+}
+.control-panel h2 { margin-bottom: 10px; color: #333; }
+.fact-group { margin: 10px 0; }
+
+/* ==== КНОПКИ ==== */
+button {
+    padding: 8px 12px;
+    margin: 5px 0;
+    border: 1px solid #333;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+button:hover { background: #ddd; }
+
+/* ==== ВІЗУАЛІЗАЦІЯ КРАНІВ ==== */
+.visualization {
+    background: #eee;
+    padding: 15px;
+    border-radius: 8px;
+}
+.faucets-container {
+    display: flex; 
+    justify-content: space-around; 
+    margin: 20px 0;
+}
+.faucet { text-align: center; }
+.faucet-body {
+    width: 50px; 
+    height: 80px; 
+    background: #ccc; 
+    margin: 0 auto;
+}
+.faucet-label { margin-top: 5px; font-size: 0.85em; }
+.faucet-status { font-size: 0.75em; color: #555; }
+
+/* ==== ПОТОКИ ВОДИ ==== */
+.water-stream { width: 5px; height: 0; background: #333; margin: 5px auto; }
+
+/* ==== СКЛЯНКА ==== */
+.glass { width: 150px; height: 200px; border: 2px solid #333; margin: 0 auto; border-radius: 0 0 10px 10px; overflow: hidden; background: #fff; }
+.water-in-glass { width: 100%; height: 0; background: #66ccff; transition: height 0.3s; }
+.temperature-indicator { text-align: center; margin-top: 5px; font-weight: bold; }
+
+/* ==== ВІДОБРАЖЕННЯ ФАКТІВ ==== */
+.facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 10px; }
+.fact-item { padding: 5px; text-align: center; border: 1px solid #333; border-radius: 4px; font-size: 0.85em; }
+.fact-item.true { background: #cfc; }
+.fact-item.false { background: #fcc; }
+
+/* ==== ЛОГ ВИКОНАННЯ ==== */
+.execution-log { padding: 15px; background: #eee; margin-top: 20px; border-radius: 8px; }
+.log-entry { background: #fff; padding: 10px; margin: 5px 0; border-left: 3px solid #333; }
+
+/* ==== ПАНЕЛЬ ПРАВИЛ ==== */
+.rules-panel { background: #eee; padding: 15px; border-radius: 8px; margin-top: 20px; }
+.rules-list { margin-top: 10px; }
+.rule-item { padding: 10px; background: #fff; border-left: 3px solid #333; margin-bottom: 5px; }

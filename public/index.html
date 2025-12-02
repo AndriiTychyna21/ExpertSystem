@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Експертна система душу</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Експертна система керування температурою</h1>
+        <p>Лабораторна робота №5</p>
+        <a href="lab7.html">Перейти до Лабораторної роботи №7</a>
+    </header>
+
+    <div class="main">
+        <!-- Панель керування -->
+        <div class="controls">
+            <h2>Факти системи</h2>
+            <label><input type="checkbox" id="f1"> f1 - Вентиль гарячої води відкритий</label>
+            <label><input type="checkbox" id="f2"> f2 - Вентиль холодної води відкритий</label>
+            <label><input type="checkbox" id="f3"> f3 - Вентиль гарячої води повністю відкритий</label>
+            <label><input type="checkbox" id="f4"> f4 - Вентиль холодної води повністю відкритий</label>
+            <label><input type="checkbox" id="f5"> f5 - Вода гаряча</label>
+            <label><input type="checkbox" id="f6"> f6 - Вода холодна</label>
+            <label><input type="checkbox" id="f7" disabled> f7 - Вода тепла (ціль)</label>
+            <label>f8 - Крок вентиля: <input type="number" id="f8" value="1" min="1" max="10"></label>
+
+            <div class="buttons">
+                <button onclick="setPreset1()">Набір 1</button>
+                <button onclick="setPreset2()">Набір 2</button>
+                <button onclick="setState()">Встановити стан</button>
+                <button onclick="solve()">Запустити</button>
+                <button onclick="reset()">Скинути</button>
+            </div>
+        </div>
+
+        <!-- Візуалізація -->
+        <div class="visual">
+            <h2>Система</h2>
+            <div class="faucets">
+                <div>
+                    <div id="hot-faucet">Гаряча вода</div>
+                    <div id="hot-status">Закрито</div>
+                </div>
+                <div>
+                    <div id="cold-faucet">Холодна вода</div>
+                    <div id="cold-status">Закрито</div>
+                </div>
+            </div>
+            <div class="glass">
+                <div id="water" class="water"></div>
+                <div id="temp-indicator">Порожньо</div>
+            </div>
+            <div id="facts-display"></div>
+        </div>
+
+        <!-- Правила -->
+        <div class="rules">
+            <h2>База правил</h2>
+            <div class="rules-buttons">
+                <button onclick="loadRules()">Завантажити</button>
+                <button onclick="addNewRule()">Додати</button>
+                <button onclick="saveRules()">Зберегти</button>
+                <button onclick="resetRules()">Скинути</button>
+            </div>
+            <div id="rules-list"></div>
+        </div>
+    </div>
+
+    <!-- Лог -->
+    <div class="log">
+        <h2>Лог виконання</h2>
+        <div id="log-content"></div>
+    </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
